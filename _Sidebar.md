@@ -4,5 +4,5 @@
 - [[Dépendances]]
 - [[Securité]]
   - [[Token]]
-- [[Server]]
+- [[Serveur]]
   - [[Axios]]
