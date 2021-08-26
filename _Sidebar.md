@@ -1,2 +1,2 @@
 # Sommaire
-[[homepage]]
+[[home]]
