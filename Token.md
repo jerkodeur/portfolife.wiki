@@ -1,3 +1,5 @@
+<a name="top></a>  
+[[Authentification avec Token JWT]]
 Afin de sécuriser les requêtes entre le client et le serveur, l'application fais appel aux tokens d'authentifications.
 
 ## Authentification avec Token JWT
@@ -23,6 +25,7 @@ différentes :
   - Signature  
 
 > Ces trois parties sont chacunes encodées en base64url, puis concaténées en utilisant des points (“.”).
+[⬆️ Haut de la page](#top)  
 
 ### 1) JWT / Header
 La première partie, le Header, est un JSON encodé en base64 qui décrit le type de token et l'algorithme utilisé pour la signature.
@@ -60,6 +63,7 @@ Une fois ces 3 éléments générés, on peut assembler notre token JWT.
 En reprenant les exemples précédents, le token retourné sera :
 `eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWJqZWN0IjoiSm9obiBkb2UiLCJhZG1pbiI6dHJ1ZSwiaWF0IjoiMTQ4NTk2ODEwNSJ9 .fiSiLFuR4RYuw606Djr2KtQ7y2u-G6OzlHchzklBcd0`
 > On peut copier ce token sur https://jwt.io/ pour tester son décodage.
+[⬆️ Haut de la page](#top)    
 
 # Utilisation de JWT
 ## Installation
@@ -121,3 +125,4 @@ Axios.post('/admins', {email, password})
     })
     .catch(err => console.log(err.response.data.message)
 ```
+[⬆️ Haut de la page](#top)  
