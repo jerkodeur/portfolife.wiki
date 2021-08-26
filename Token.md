@@ -1,5 +1,5 @@
 <a name="top></a>  
-- [Authentification avec Token JWT](authentification-avec-token-jwt)  
+- [Authentification avec Token JWT](#authentification-avec-token-jwt)  
 Afin de sécuriser les requêtes entre le client et le serveur, l'application fais appel aux tokens d'authentifications.
 
 ## Authentification avec Token JWT
