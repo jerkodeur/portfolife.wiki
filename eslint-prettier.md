@@ -15,7 +15,7 @@
 npm install eslint --save-dev
 ```
 Vous devez ensuite configurer un fichier de configuration, et le moyen le plus simple de le faire est d'utiliser l'indicateur --init:
-```sha
+```sh
 npx eslint --init
 ```
 Cela va créer un fichier de configuration _.eslintrc.json_
