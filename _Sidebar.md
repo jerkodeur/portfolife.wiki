@@ -6,3 +6,5 @@
   - [[Token]]
 - [[Serveur]]
   - [[Axios]]
+- [[Configuration]]
+  -[[eslint-prettier]]
