@@ -7,4 +7,4 @@
 - [[Serveur]]
   - [[Axios]]
 - [[Configuration]]
-  -[[eslint-prettier]]
+  - [[eslint-prettier]]
