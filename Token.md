@@ -37,7 +37,8 @@ Afin de sécuriser les requêtes entre le client et le serveur, l'application fa
   - Signature
 
 > Ces trois parties sont chacunes encodées en base64url, puis concaténées en utilisant des points (“.”).  
-> [⬆️ Haut de la page](#top)  
+
+[⬆️ Haut de la page](#top)  
 
 ### Le Header
 
@@ -83,6 +84,7 @@ En reprenant les exemples précédents, le token retourné sera :
 `eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWJqZWN0IjoiSm9obiBkb2UiLCJhZG1pbiI6dHJ1ZSwiaWF0IjoiMTQ4NTk2ODEwNSJ9 .fiSiLFuR4RYuw606Djr2KtQ7y2u-G6OzlHchzklBcd0`
 
 > On peut copier ce token sur https://jwt.io/ pour tester son décodage.  
+
 [⬆️ Haut de la page](#top)  
 
 # Utilisation de JWT
