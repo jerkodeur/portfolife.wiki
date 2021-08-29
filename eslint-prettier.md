@@ -18,7 +18,7 @@ Vous devez ensuite configurer un fichier de configuration, et le moyen le plus s
 ```sh
 npx eslint --init
 ```
-Cela va créer un fichier de configuration _.eslintrc.json_
+Cela va créer un fichier de configuration _.eslintrc.json_  
 `Pour demande à eslint d'ignorer certains fichiers, il faut créer un fichier .eslintignore à la racine du projet et y insérer les fichiers à ignorer`
 
 <a name="verif_errors"></a>
