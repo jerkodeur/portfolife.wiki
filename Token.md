@@ -82,8 +82,8 @@ Une fois ces 3 éléments générés, on peut assembler notre token JWT.
 En reprenant les exemples précédents, le token retourné sera :
 `eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWJqZWN0IjoiSm9obiBkb2UiLCJhZG1pbiI6dHJ1ZSwiaWF0IjoiMTQ4NTk2ODEwNSJ9 .fiSiLFuR4RYuw606Djr2KtQ7y2u-G6OzlHchzklBcd0`
 
-> On peut copier ce token sur https://jwt.io/ pour tester son décodage.
-> [⬆️ Haut de la page](#top)  
+> On peut copier ce token sur https://jwt.io/ pour tester son décodage.  
+[⬆️ Haut de la page](#top)  
 
 # Utilisation de JWT
 
